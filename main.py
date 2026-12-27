@@ -1,4 +1,4 @@
-"""Write the sorry-I'm-late one-liner to /output/entry.txt."""
+"""Write the late-reply excuse, answered in my head, to /output/entry.txt."""
 
 from pathlib import Path
 
